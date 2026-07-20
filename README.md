@@ -1,4 +1,6 @@
 # 🚀 QuizMania – AI-Powered Aptitude Learning Platform
+[![Frontend Deployment](https://img.shields.io/badge/Frontend-Vercel-black)](https://ai-powered-aptitude-learning-app-l6.vercel.app/)
+[![Backend Deployment](https://img.shields.io/badge/Backend-Render-purple)](https://ai-powered-aptitude-learning-app.onrender.com/)
 
 An intelligent full-stack aptitude learning platform that combines adaptive learning, AI-powered assistance, and real-time performance analytics to help students prepare for competitive exams more effectively.
 
@@ -122,9 +124,9 @@ QuizMania/
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/QuizMania.git
+git clone https://github.com/Rishika321/ai-powered-aptitude-learning-app.git
 
-cd QuizMania
+cd ai-powered-aptitude-learning-app
 ```
 
 ---
