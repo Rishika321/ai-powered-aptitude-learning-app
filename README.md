@@ -253,7 +253,7 @@ The backend requires the following variables:
 | Contributor | Role |
 |-------------|------|
 | **Rishika Raina** | Backend Development (Node.js, Express.js, MongoDB, REST APIs, Authentication, AI Integration, Analytics) |
-| **Sonia Sharma ** | Frontend Development (React.js, Vite, UI/UX, Dashboard, Student Portal, Admin Interface) |
+| **Sonia Sharma** | Frontend Development (React.js, Vite, UI/UX, Dashboard, Student Portal, Admin Interface) |
 
 ---
 
