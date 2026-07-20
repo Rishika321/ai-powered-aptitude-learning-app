@@ -6,6 +6,21 @@ QuizMania offers a seamless learning experience through personalized practice se
 
 ---
 
+## 🌐 Live Deployment
+
+🚀 QuizMania is deployed and available online.
+
+### Frontend (Vercel)
+🔗 https://ai-powered-aptitude-learning-app-l6.vercel.app/
+
+### Backend API (Render)
+🔗 https://ai-powered-aptitude-learning-app.onrender.com/
+
+### API Documentation (Swagger)
+🔗 https://ai-powered-aptitude-learning-app.onrender.com/api-docs
+
+---
+
 ## 📌 Features
 
 ### 👨‍🎓 Student Features
